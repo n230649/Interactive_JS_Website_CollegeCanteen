@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clg Canteen - Food and Fun</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">College<span>Canteen</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#variables">Variables & Scope</a></li>
+                <li><a href="#functions">Functions</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#triggers">Event Triggers</a></li>
+                <li><a href="#popups">Pop-up Boxes</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+                <li><a href="#cart">My Cart</a></li>
+            </ul>
+
+            <a href="#cart" class="cart-link">Cart 🛒</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to CampusBite!</h1>
+            <p>Good food, happy moments and a little fun.</p>
+            <p>Explore our website and enjoy a simple food ordering experience.</p>
+            <a href="#menu" class="main-button">Explore Food Menu</a>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro">
+        <h2>Enjoy Every Bite!</h2>
+        <p>
+            Discover your favourite food, try different activities
+            and enjoy an easy online food ordering experience.
+        </p>
+    </section>
+
+    <!-- Variables and Scope -->
+    <section class="content-section" id="variables">
+        <h2>Variables & Scope</h2>
+        <p class="section-description">
+            Explore how variables store information and how their scope works.
+        </p>
+
+        <div class="demo-container">
+            <div class="demo-card">
+                <h3>Variable Examples</h3>
+                <p>Click the button to see var, let and const.</p>
+                <button onclick="showVariables()">Show Variables</button>
+                <p class="output" id="variableOutput">Result</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Global Scope</h3>
+                <p>Access a variable declared outside a function.</p>
+                <button onclick="showGlobalScope()">Check Global Scope</button>
+                <p class="output" id="globalOutput">Result</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Local Scope</h3>
+                <p>Access a variable declared inside a function.</p>
+                <button onclick="showLocalScope()">Check Local Scope</button>
+                <p class="output" id="localOutput">Result</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Block Scope</h3>
+                <p>See how let and const work inside a block.</p>
+                <button onclick="showBlockScope()">Check Block Scope</button>
+                <p class="output" id="blockOutput">Result</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Functions -->
+    <section class="content-section alternate" id="functions">
+        <h2>Functions</h2>
+        <p class="section-description">
+            Try different functions and see their results.
+        </p>
+
+        <div class="demo-container">
+            <div class="demo-card">
+                <h3>Function Declaration</h3>
+                <p>A normal function that displays a message.</p>
+                <button onclick="normalFunction()">Run Function</button>
+                <p class="output" id="functionOutput">Result</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Function with Parameters</h3>
+                <p>Pass a name to the function.</p>
+                <button onclick="greetUser('Student')">Greet User</button>
+                <p class="output" id="parameterOutput">Result</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Function Expression</h3>
+                <p>A function stored inside a variable.</p>
+                <button onclick="runExpression()">Run Expression</button>
+                <p class="output" id="expressionOutput">Result</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Arrow Function</h3>
+                <p>A shorter way to write a function.</p>
+                <button onclick="runArrowFunction()">Run Arrow Function</button>
+                <p class="output" id="arrowOutput">Result</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Anonymous Function</h3>
+                <p>A function without a name.</p>
+                <button onclick="runAnonymousFunction()">Run Anonymous Function</button>
+                <p class="output" id="anonymousOutput">Result</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>IIFE Function</h3>
+                <p>A function that runs immediately after creation.</p>
+                <button onclick="runIIFE()">Run IIFE</button>
+                <p class="output" id="iifeOutput">Result</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Return Value</h3>
+                <p>A function that returns a calculated result.</p>
+                <button onclick="runReturnFunction()">Calculate 20 + 30</button>
+                <p class="output" id="returnOutput">Result</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Function without Parameters</h3>
+                <p>Run a function without passing any values.</p>
+                <button onclick="functionWithoutParameters()">Run Function</button>
+                <p class="output" id="noParameterOutput">Result</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events -->
+    <section class="content-section" id="events">
+        <h2>JavaScript Events</h2>
+       
+
+        <div class="demo-container">
+
+            <div class="demo-card">
+                <h3>Click Event</h3>
+                <button id="clickButton">Click Me</button>
+                <p class="output" id="clickOutput">Click the button.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Double Click Event</h3>
+                <button id="doubleClickButton">Double Click Me</button>
+                <p class="output" id="doubleClickOutput">Double-click the button.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Mouse Over Event</h3>
+                <div class="event-box" id="mouseOverBox">
+                    Move your mouse here
+                </div>
+                <p class="output" id="mouseOverOutput">Move the mouse over the box.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Mouse Out Event</h3>
+                <div class="event-box" id="mouseOutBox">
+                    Move your mouse here
+                </div>
+                <p class="output" id="mouseOutOutput">Move the mouse away from the box.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Mouse Down and Up</h3>
+                <button id="mouseDownButton">Press and Release</button>
+                <p class="output" id="mouseButtonOutput">Press the button.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Mouse Move Event</h3>
+                <div class="event-box" id="mouseMoveBox">
+                    Move your mouse inside
+                </div>
+                <p class="output" id="mouseMoveOutput">Mouse position will appear here.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Keyboard Events</h3>
+                <input type="text" id="keyboardInput" placeholder="Type something here">
+                <p class="output" id="keyboardOutput">Press any key.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Input Event</h3>
+                <input type="text" id="inputEvent" placeholder="Enter your message">
+                <p class="output" id="inputOutput">Result</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Change Event</h3>
+                <select id="foodChoice">
+                    <option value="">Choose a food</option>
+                    <option value="Biryani">Biryani</option>
+                    <option value="Dosa">Dosa</option>
+                    <option value="Fried Rice">Fried Rice</option>
+                </select>
+                <p class="output" id="changeOutput">Select a food item.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Focus and Blur Events</h3>
+                <input type="text" id="focusInput" placeholder="Click inside this box">
+                <p class="output" id="focusOutput">Click inside or outside the input.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Form Submit Event</h3>
+                <form id="sampleForm">
+                    <input type="text" id="formName" placeholder="Enter your name" required>
+                    <button type="submit">Submit</button>
+                </form>
+                <p class="output" id="formOutput">Submit the form.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Event Triggers -->
+    <section class="content-section alternate" id="triggers">
+        <h2>Event Triggers</h2>
+        <p class="section-description">
+            Try different ways of handling and triggering events.
+        </p>
+
+        <div class="demo-container">
+
+            <div class="demo-card">
+                <h3>Inline Event</h3>
+                <button onclick="inlineEvent()">Click Here</button>
+                <p class="output" id="inlineOutput">Click the button.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>DOM Event Property</h3>
+                <button id="domButton">Click Here</button>
+                <p class="output" id="domOutput">Click the button.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Add Event Listener</h3>
+                <button id="listenerButton">Click Here</button>
+                <p class="output" id="listenerOutput">Listener is active.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Remove Event Listener</h3>
+                <button id="removeListenerButton">Remove Listener</button>
+                <button id="addListenerButton">Add Listener Again</button>
+                <p class="output" id="removeOutput">Try removing the listener.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Programmatic Click</h3>
+                <button id="actualClickButton">Actual Button</button>
+                <button onclick="triggerClick()">Trigger Click</button>
+                <p class="output" id="programOutput">Click the trigger button.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Custom Event</h3>
+                <button onclick="triggerCustomEvent()">Trigger Custom Event</button>
+                <p class="output" id="customOutput">Click to trigger a custom event.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Pop-up Boxes -->
+    <section class="content-section" id="popups">
+        <h2>Pop-up Boxes</h2>
+        <p class="section-description">
+            Click the buttons to explore different pop-up boxes.
+        </p>
+
+        <div class="popup-container">
+            <div class="demo-card">
+                <h3>Alert Box</h3>
+                <p>Displays a message with an OK button.</p>
+                <button onclick="showAlert()">Show Alert</button>
+            </div>
+
+            <div class="demo-card">
+                <h3>Confirm Box</h3>
+                <p>Allows you to choose OK or Cancel.</p>
+                <button onclick="showConfirm()">Show Confirm</button>
+                <p class="output" id="confirmOutput">Your choice will appear here.</p>
+            </div>
+
+            <div class="demo-card">
+                <h3>Prompt Box</h3>
+                <p>Allows you to enter your name.</p>
+                <button onclick="showPrompt()">Show Prompt</button>
+                <p class="output" id="promptOutput">Your name will appear here.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Menu -->
+    <section class="content-section alternate" id="menu">
+        <h2>Our Food Menu</h2>
+        <p class="section-description">
+            Choose your favourite food and add it to your cart.
+        </p>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search food items...">
+            <button onclick="searchFood()">Search</button>
+            <button onclick="resetSearch()" class="reset-button">Show All</button>
+        </div>
+
+        <div class="food-container">
+
+            <div class="food-card" data-name="Veg Fried Rice">
+                <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600" alt="Veg Fried Rice">
+                <h3>Veg Fried Rice</h3>
+                <p>Delicious vegetable fried rice.</p>
+                <h4>₹80</h4>
+                <button onclick="addToCart('Veg Fried Rice', 80)">Add to Cart</button>
+            </div>
+
+            <div class="food-card" data-name="Chicken Biryani">
+                <img src="https://images.unsplash.com/photo-1563379091339-03246963d96c?w=600" alt="Chicken Biryani">
+                <h3>Chicken Biryani</h3>
+                <p>Traditional spicy chicken biryani.</p>
+                <h4>₹150</h4>
+                <button onclick="addToCart('Chicken Biryani', 150)">Add to Cart</button>
+            </div>
+
+            <div class="food-card" data-name="Masala Dosa">
+                <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=600" alt="Masala Dosa">
+                <h3>Masala Dosa</h3>
+                <p>Crispy dosa with potato masala.</p>
+                <h4>₹60</h4>
+                <button onclick="addToCart('Masala Dosa', 60)">Add to Cart</button>
+            </div>
+
+            <div class="food-card" data-name="Sandwich">
+                <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600" alt="Sandwich">
+                <h3>Sandwich</h3>
+                <p>Fresh and tasty vegetable sandwich.</p>
+                <h4>₹50</h4>
+                <button onclick="addToCart('Sandwich', 50)">Add to Cart</button>
+            </div>
+
+            <div class="food-card" data-name="Fresh Juice">
+                <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=600" alt="Fresh Juice">
+                <h3>Fresh Juice</h3>
+                <p>Refreshing fruit juice.</p>
+                <h4>₹40</h4>
+                <button onclick="addToCart('Fresh Juice', 40)">Add to Cart</button>
+            </div>
+
+        </div>
+
+        <p id="noResults" class="no-results"></p>
+    </section>
+
+    <!-- Cart -->
+    <section class="content-section" id="cart">
+        <h2>My Cart 🛒</h2>
+        <p class="section-description">Check your selected food items and bill.</p>
+
+        <div class="cart-content">
+            <div id="cartItems">
+                <p class="empty-message">Your cart is empty.</p>
+            </div>
+
+            <div class="bill">
+                <h3>Bill Details</h3>
+                <p>Subtotal: <span id="subtotal">₹0.00</span></p>
+                <p>GST (5%): <span id="gst">₹0.00</span></p>
+                <p>Discount (10%): <span id="discount">₹0.00</span></p>
+                <hr>
+                <h3>Total: <span id="total">₹0.00</span></h3>
+
+                <button class="order-button" onclick="placeOrder()">Place Order</button>
+                <button class="clear-button" onclick="clearCart()">Clear Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>CampusBite</h3>
+        <p>Good Food, Great Mood!</p>
+        <p>© 2026 CampusBite. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
