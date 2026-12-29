@@ -472,3 +472,15 @@ footer h3 {
         gap: 12px;
     }
 }
+/* Vanilla Tilt 3D Effect */
+.food-card,
+.demo-card,
+.event-box,
+.hero-content,
+.bill,
+.cart-item,
+.empty-message,
+.output {
+    transform-style: preserve-3d;
+    will-change: transform;
+}

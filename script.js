@@ -765,22 +765,18 @@ window.addEventListener("scroll", function() {
     console.log("Page is scrolling.");
 
 });
+
 // =====================================
-// VANILLA TILT.JS - 3D FOOD CARD EFFECT
+// VANILLA TILT.JS - 3D EFFECT FOR ALL BOXES
 // =====================================
 
-VanillaTilt.init(document.querySelectorAll(".food-card"), {
-
-    max: 40,
-
+VanillaTilt.init(document.querySelectorAll(
+    ".food-card, .demo-card, .event-box, .hero-content, .bill, .cart-item, .empty-message, .output"
+), {
+    max: 25,
     speed: 400,
-
     glare: true,
-
-    "max-glare": 0.3,
-
-    scale: 1.05,
-
+    "max-glare": 0.25,
+    scale: 1.03,
     transition: true
-
 });
