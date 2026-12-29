@@ -780,3 +780,21 @@ VanillaTilt.init(document.querySelectorAll(
     scale: 1.03,
     transition: true
 });
+// Typewriter Effect
+const typewriter = new Typewriter('#typewriter', {
+    loop: true,
+    delay: 60,
+    deleteSpeed: 30
+});
+
+typewriter
+    .typeString('Fresh food, just a click away!')
+    .pauseFor(2000)
+    .deleteAll()
+    .typeString('Your favourite meals, made easy!')
+    .pauseFor(2000)
+    .deleteAll()
+    .typeString('Order online. Enjoy more!')
+    .pauseFor(2000)
+    .deleteAll()
+    .start();
