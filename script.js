@@ -765,3 +765,22 @@ window.addEventListener("scroll", function() {
     console.log("Page is scrolling.");
 
 });
+// =====================================
+// VANILLA TILT.JS - 3D FOOD CARD EFFECT
+// =====================================
+
+VanillaTilt.init(document.querySelectorAll(".food-card"), {
+
+    max: 40,
+
+    speed: 400,
+
+    glare: true,
+
+    "max-glare": 0.3,
+
+    scale: 1.05,
+
+    transition: true
+
+});
