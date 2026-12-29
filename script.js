@@ -780,6 +780,15 @@ VanillaTilt.init(document.querySelectorAll(
     scale: 1.03,
     transition: true
 });
+
+// Initialize AOS animations
+AOS.init({
+    duration: 1000,
+    offset: 120,
+    easing: 'ease-in-out',
+    once: false,
+    mirror: true
+});
 // Typewriter Effect
 const typewriter = new Typewriter('#typewriter', {
     loop: true,

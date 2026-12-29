@@ -6,6 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clg Canteen - Food and Fun</title>
     <link rel="stylesheet" href="style.css">
+    <!-- AOS CSS -->
+    <link
+        href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+        rel="stylesheet"
+    >
 </head>
 <body>
 
@@ -31,8 +36,8 @@
 
     <!-- Home Section -->
     <section class="hero" id="home">
-        <div class="hero-content">
-            <h1 id = "welcome-typewriter">Welcome to CampusBite!</h1>
+        <div class="hero-content" data-aos="fade-up">
+            <h1 id = "welcome-typewriter" data-aos="fade-right">Welcome to CampusBite!</h1>
             <p >Good food, happy moments and a little fun.</p>
             <p >Explore our website and enjoy a simple food ordering experience.</p>
             <a href="#menu" class="main-button">Explore Food Menu</a>
@@ -40,7 +45,7 @@
     </section>
 
     <!-- Introduction -->
-    <section class="intro">
+    <section class="intro" data-aos="fade-up">
         <h2>Enjoy Every Bite!</h2>
         <p >
             Discover your favourite food, try different activities
@@ -422,6 +427,8 @@
 
     <!-- Vanilla Tilt.js Library -->
     <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+    <!-- AOS JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
     <!-- Typewriter.js Library -->
     <script src="https://unpkg.com/typewriter-effect@3/dist/core.js"></script>
 
