@@ -788,13 +788,26 @@ const typewriter = new Typewriter('#typewriter', {
 });
 
 typewriter
-    .typeString('Fresh food, just a click away!')
+    .typeString('College Canteen')
     .pauseFor(2000)
     .deleteAll()
-    .typeString('Your favourite meals, made easy!')
+    
+    .start();
+// Typewriter effect for Welcome CampusBite
+const welcomeTypewriter = new Typewriter('#welcome-typewriter', {
+    loop: true,
+    delay: 60,
+    deleteSpeed: 30
+});
+
+welcomeTypewriter
+    .typeString('Welcome to CampusBite!')
     .pauseFor(2000)
     .deleteAll()
-    .typeString('Order online. Enjoy more!')
+    .typeString('Good food, happy moments!')
+    .pauseFor(2000)
+    .deleteAll()
+    .typeString('Your favourite food is just a click away!')
     .pauseFor(2000)
     .deleteAll()
     .start();
